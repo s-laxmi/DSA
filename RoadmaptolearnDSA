@@ -1,0 +1,190 @@
+🚀 DSA Roadmap (Beginner → Expert)
+📌 Step 1: Learn a Programming Language (1–2 weeks)
+
+Choose ONE language and stick with it:
+
+C++ (best for competitive programming)
+
+Java (industry-friendly)
+
+Python (easier, slower for CP but fine for interviews)
+
+Learn basics:
+
+Variables, loops, functions
+
+Recursion
+
+Arrays, strings
+
+OOP (optional for now)
+
+📌 Step 2: Master Time & Space Complexity (Big-O)
+
+This is crucial. Understand:
+
+O(1), O(n), O(n²), O(log n), O(n log n)
+
+Best, worst, average case
+
+Space complexity
+
+📌 Step 3: Learn Data Structures (with coding)
+### ⭐ Core Data Structures
+
+Arrays
+
+Strings
+
+Linked List (Singly, Doubly)
+
+Stacks
+
+Queues
+
+Hash Maps / Hash Sets
+
+Trees
+
+Binary Tree
+
+Binary Search Tree
+
+Heaps (Priority Queue)
+
+Graphs
+
+Adjacency list/matrix
+
+BFS/DFS
+
+📌 Step 4: Learn Algorithms
+⭐ Searching & Sorting
+
+Binary Search
+
+Bubble, Selection, Insertion
+
+Merge Sort
+
+Quick Sort
+
+⭐ Recursion + Backtracking
+
+Factorial, Fibonacci
+
+Permutations
+
+N-Queens
+
+Subset sums
+
+⭐ Tree Algorithms
+
+Inorder, preorder, postorder
+
+Height, diameter
+
+Lowest Common Ancestor
+
+Level-order (BFS)
+
+⭐ Graph Algorithms
+
+BFS, DFS
+
+Cycle detection
+
+Shortest path: Dijkstra
+
+MST: Prim, Kruskal
+
+Topological sort
+
+⭐ Dynamic Programming (Hard but important)
+
+0/1 Knapsack
+
+LIS
+
+LCS
+
+DP on trees
+
+DP on grids
+
+📌 Step 5: Start Solving Problems (VERY IMPORTANT)
+
+Use platforms like:
+
+LeetCode
+
+CodeStudio
+
+GeeksforGeeks
+
+HackerRank
+
+Codeforces (for competitive programming)
+
+Suggested path on LeetCode:
+
+Arrays (30–40 problems)
+
+Strings (20–30 problems)
+
+Hashmap (15–20 problems)
+
+Two pointers (20–25)
+
+Sliding window (15–20)
+
+Linked list (20)
+
+Trees (25–30)
+
+Graphs (20–25)
+
+DP (30–40)
+
+📌 Step 6: Build Pattern Recognition
+
+Learn problem-solving patterns like:
+
+Two pointers
+
+Sliding window
+
+Binary search on answer
+
+Prefix/suffix
+
+Greedy
+
+DFS/BFS levels
+
+Kadane’s algorithm
+
+Backtracking template
+
+DP table/memoization template
+
+📌 Step 7: Mock Interviews + Contest Practice
+
+Solve timed tests
+
+Participate in Codeforces/LeetCode weekly
+
+Do mock interviews on Pramp or Interviewing.io
+
+🎯 Final Output After Finishing This Roadmap
+
+You will be able to solve:
+
+medium-level DSA problems consistently
+
+most interview questions
+
+competitive coding questions
+
+optimized and clean code
